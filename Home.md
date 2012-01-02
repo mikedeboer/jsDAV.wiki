@@ -16,3 +16,6 @@ Usually there will be someone to quickly answer your questions.
   * [CalDAV](wiki/caldav)
   * [CardDAV](wiki/carddav)
   * [Scalability](wiki/scalability)
+
+
+*Based on the original document at http://code.google.com/p/sabredav/wiki/*
