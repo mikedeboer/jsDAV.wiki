@@ -93,8 +93,8 @@ but in the meantime we'll return '200 Ok' for HEAD requests on collections.
 
 ### Properties
 Windows XP requires a special format for the getlastmodified dav property in the 
-propfind response. An example is :
-    <d:getlastmodified xmlns:b="urn:uuid:c2f41010-65b3-11d1-a29f-00aa00c14882/" b:dt="dateTime.rfc1123">Sat, 26 Apr 2008 18:00:18 -0400</d:getlastmodified>
+propfind response. An example is :  
+    `<d:getlastmodified xmlns:b="urn:uuid:c2f41010-65b3-11d1-a29f-00aa00c14882/" b:dt="dateTime.rfc1123">Sat, 26 Apr 2008 18:00:18 -0400</d:getlastmodified>`
 Windows XP requests the following webdav properties when making requests:  
   * name  
   * parentname  
@@ -148,10 +148,10 @@ Windows XP sends encoded characters in HTTP requests as ISO-8859-1. Possibly eve
 CP-1252, but this has yet to be verified.
 
 ### Another locking bug
-Normally windows unlocks files with the following header in the UNLOCK request:
-    Lock-Token: <opaquelocktoken:98b0726b-b34f-4778-9c35-da3927b6fe36>
-For some reason however, it will specify it incorrectly.
-    Lock-Token: opaquelocktoken:98b0726b-b34f-4778-9c35-da3927b6fe36
+Normally windows unlocks files with the following header in the UNLOCK request:  
+    `Lock-Token: <opaquelocktoken:98b0726b-b34f-4778-9c35-da3927b6fe36>`
+For some reason however, it will specify it incorrectly.  
+    `Lock-Token: opaquelocktoken:98b0726b-b34f-4778-9c35-da3927b6fe36`
 In jsDAV there's a workaround for this behaviour.
 
 ### File size limitations
