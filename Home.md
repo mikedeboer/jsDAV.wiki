@@ -8,7 +8,7 @@ Usually there will be someone to quickly answer your questions.
 
 ### Pages
   * [Getting Started][getting_started]
-  * [Installation][installation]
+  * [Installation][installation.md]
   * [FAQ][faq]
   * [Integration Guide][integration_guide]
   * [Plugins][plugins]
