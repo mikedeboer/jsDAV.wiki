@@ -3,7 +3,8 @@
 To get started with jsDAV, check out the Installation and Getting Started documents.
 
 The documentation is an ever ongoing project, so if you're looking for something you 
-can't find here, head over to the mailing list and ask your question there. 
+can't find here, head over to #cloud9ide on IRC or post an issue at 
+<https://github.com/mikedeboer/jsDAV/issues>.  
 Usually there will be someone to quickly answer your questions.
 
 ### Pages
