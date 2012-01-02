@@ -113,7 +113,8 @@ Windows XP requests the following webdav properties when making requests:
   * isstructureddocument  
   * defaultdocument  
   * displayname  
-  * isroot  
+  * isroot
+
 Windows (XP and Vista) introduces the following properties under the "urn:schemas-microsoft-com:" xml namespace:  
   * Win32CreationTime (example: Sat, 26 Apr 2008 20:38:50 GMT)  
   * Win32LastAccessTime (same format)  
