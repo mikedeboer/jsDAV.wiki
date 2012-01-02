@@ -19,10 +19,7 @@ the root of a domainname. There's no way you can connect to a url deeper in the
 WebDAV structure, because it will traverse every part of the path and make PROPFIND 
 requests. So you have to make absolutely sure you have SabreDAV installed on a root 
 url. If you are using apache, you can use mod_rewrite to map every single request to 
-your WebDAV server, for example:
-
-    RewriteEngine On
-    RewriteRule ^/(.*)$ /server.php [L]
+your WebDAV server.
 
 Windows XP has even more quirks, and will treat the root of your WebDAV server as 
 if it was connecting to an SMB server. You'll notice that when you're connecting, 
