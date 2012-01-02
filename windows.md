@@ -151,9 +151,9 @@ CP-1252, but this has yet to be verified.
 
 ### Another locking bug
 Normally windows unlocks files with the following header in the UNLOCK request:  
-    `Lock-Token: <opaquelocktoken:98b0726b-b34f-4778-9c35-da3927b6fe36>`
+    `Lock-Token: <opaquelocktoken:98b0726b-b34f-4778-9c35-da3927b6fe36>`  
 For some reason however, it will specify it incorrectly.  
-    `Lock-Token: opaquelocktoken:98b0726b-b34f-4778-9c35-da3927b6fe36`
+    `Lock-Token: opaquelocktoken:98b0726b-b34f-4778-9c35-da3927b6fe36`  
 In jsDAV there's a workaround for this behaviour.
 
 ### File size limitations
@@ -187,4 +187,4 @@ for {DAV:}displayname entirely.
 greenbytes.de has a good list of information with detailed information about some 
 of these bugs.
 
-    *Based on the original document at http://code.google.com/p/sabredav/wiki/Windows*
+*Based on the original document at http://code.google.com/p/sabredav/wiki/Windows*
