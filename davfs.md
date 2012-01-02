@@ -26,7 +26,7 @@ DavFSv2 asks for the following properties from the DAV: namespace
   * getlastmodified  
   * resourcetype
 
-And from the `http://apache.org/dav/props/` xml namespace
+And from the `http://apache.org/dav/props/` xml namespace  
   * executable
 
 *Based on the original document at http://code.google.com/p/sabredav/wiki/DavFS*
