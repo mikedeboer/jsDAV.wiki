@@ -7,12 +7,12 @@ can't find here, head over to the mailing list and ask your question there.
 Usually there will be someone to quickly answer your questions.
 
 ### Pages
-  * [Getting Started](getting_started)
-  * [Installation](installation)
-  * [FAQ](faq)
-  * [Integration Guide](integration_guide)
-  * [Plugins](plugins)
-  * [Authentication](authentication)
-  * [CalDAV](caldav)
-  * [CardDAV](carddav)
-  * [Scalability](scalability)
+  * [Getting Started](wiki/getting_started)
+  * [Installation](wiki/installation)
+  * [FAQ](wiki/faq)
+  * [Integration Guide](wiki/integration_guide)
+  * [Plugins](wiki/plugins)
+  * [Authentication](wiki/authentication)
+  * [CalDAV](wiki/caldav)
+  * [CardDAV](wiki/carddav)
+  * [Scalability](wiki/scalability)
