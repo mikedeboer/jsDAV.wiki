@@ -24,58 +24,58 @@ The biggest problem with Finder and OS/X in general is the messiness it leaves
 behind and the unneeded amount of requests.. Here's a list of requests Finder makes 
 after mounting the share
 
-OPTIONS [baseurl] - First it checks, as it should if this is a valid WebDAV server  
-PROPFIND [baseurl] - Properties of root path  
-PROPFIND [baseurl] - Exact same query, except now its asking for quota information (could have been merged with step #2)  
-PROPFIND [baseurl] - Exact same as request #2  
-PROPFIND [baseurl] - Another one, exact same  
-PROPFIND [baseurl] - Same thing  
-PROPFIND [baseurl] - You guessed it  
-PROPFIND [baseurl] - sigh..  
-PROPFIND [baseurl]/mach_kernel - Its looking for the kernel image, not sure why..  
-PROPFIND [baseurl]/.Spotlight-V100 - Looking for spotlight configuration  
-PROPFIND [baseurl]/._. - OS/X stores resource data in a file of the format ._filename This file is used to store additional meta-data for filesystem that don't support this. It's really annoyhing and OS/X does it on windows shares too  
-PROPFIND [baseurl]/Backups.backupdb - Backup configuration  
-PROPFIND [baseurl]/._. - Exact same thing as before  
-PROPFIND [baseurl]/.metadata_never_index - haven't looked up what this means  
-PROPFIND [baseurl]/Backups.backupdb - Same as before  
-PROPFIND [baseurl]/Backups.backupdb - OS/X tries it twice, just to be sure  
-PROPFIND [baseurl]/._. - Redundant again  
-PROPFIND [baseurl]/._. - Redundant  
-PROPFIND [baseurl]/.metadata_never_index - Redundant  
-PROPFIND [baseurl] - Redundant  
-PROPFIND [baseurl]/Contents - Not sure what this file means  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/Contents` - redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/._. - Redundant  
-PROPFIND [baseurl]/._. - Redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/mach_kernel - redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/Backups.backupdb - redundant  
-PROPFIND [baseurl]/._. - Redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/._. - Redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/._. - Redundant  
-PROPFIND [baseurl]/.DS_Store - Finder stores things like the background and other directory-specific settings  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/mach_kernel - redundant  
-PROPFIND [baseurl]/._. - Redundant  
-PROPFIND [baseurl]/._. - Redundant  
-PROPFIND [baseurl]/._. - Redundant  
-PROPFIND [baseurl]/._. - Redundant  
-PROPFIND [baseurl]/Backups.backupdb - redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl]/Contents - redundant  
-PROPFIND [baseurl] - Redundant  
-PROPFIND [baseurl] - Redundant  
+    OPTIONS [baseurl] - First it checks, as it should if this is a valid WebDAV server  
+    PROPFIND [baseurl] - Properties of root path  
+    PROPFIND [baseurl] - Exact same query, except now its asking for quota information (could have been merged with step #2)  
+    PROPFIND [baseurl] - Exact same as request #2  
+    PROPFIND [baseurl] - Another one, exact same  
+    PROPFIND [baseurl] - Same thing  
+    PROPFIND [baseurl] - You guessed it  
+    PROPFIND [baseurl] - sigh..  
+    PROPFIND [baseurl]/mach_kernel - Its looking for the kernel image, not sure why..  
+    PROPFIND [baseurl]/.Spotlight-V100 - Looking for spotlight configuration  
+    PROPFIND [baseurl]/._. - OS/X stores resource data in a file of the format ._filename This file is used to store additional meta-data for filesystem that don't support this. It's really annoyhing and OS/X does it on windows shares too  
+    PROPFIND [baseurl]/Backups.backupdb - Backup configuration  
+    PROPFIND [baseurl]/._. - Exact same thing as before  
+    PROPFIND [baseurl]/.metadata_never_index - haven't looked up what this means  
+    PROPFIND [baseurl]/Backups.backupdb - Same as before  
+    PROPFIND [baseurl]/Backups.backupdb - OS/X tries it twice, just to be sure  
+    PROPFIND [baseurl]/._. - Redundant again  
+    PROPFIND [baseurl]/._. - Redundant  
+    PROPFIND [baseurl]/.metadata_never_index - Redundant  
+    PROPFIND [baseurl] - Redundant  
+    PROPFIND [baseurl]/Contents - Not sure what this file means  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/Contents` - redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/._. - Redundant  
+    PROPFIND [baseurl]/._. - Redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/mach_kernel - redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/Backups.backupdb - redundant  
+    PROPFIND [baseurl]/._. - Redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/._. - Redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/._. - Redundant  
+    PROPFIND [baseurl]/.DS_Store - Finder stores things like the background and other directory-specific settings  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/mach_kernel - redundant  
+    PROPFIND [baseurl]/._. - Redundant  
+    PROPFIND [baseurl]/._. - Redundant  
+    PROPFIND [baseurl]/._. - Redundant  
+    PROPFIND [baseurl]/._. - Redundant  
+    PROPFIND [baseurl]/Backups.backupdb - redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl]/Contents - redundant  
+    PROPFIND [baseurl] - Redundant  
+    PROPFIND [baseurl] - Redundant  
 And lastly it downloads every single file in the folder, regardless of the size..
 
 So, as a result of all this. Finder is among the slowest of WebDAV clients.. A 
