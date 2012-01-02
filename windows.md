@@ -92,6 +92,7 @@ but in the meantime we'll return '200 Ok' for HEAD requests on collections.
 Windows XP requires a special format for the getlastmodified dav property in the 
 propfind response. An example is :  
     `<d:getlastmodified xmlns:b="urn:uuid:c2f41010-65b3-11d1-a29f-00aa00c14882/" b:dt="dateTime.rfc1123">Sat, 26 Apr 2008 18:00:18 -0400</d:getlastmodified>`
+
 Windows XP requests the following webdav properties when making requests:  
   * name  
   * parentname  
