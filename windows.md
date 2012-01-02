@@ -133,12 +133,13 @@ It was also reported that in certain cases `HKEY_LOCAL_MACHINE\SYSTEM\CurrentCon
 needs to be set to `2`  
   * KB928692  
   * KB841215  
-Save the following to a .reg file and open it to simplify patching the registry:  
+Save the following to a .reg file and open it to simplify patching the registry:
+
     [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\WebClient\Parameters]
     "UseBasicAuth"=dword:00000001
     "BasicAuthLevel"=dword:00000002
-In some cases Windows will incorrectly prepend the NT domain to the username with two backslashes. Example:
-    MYDOMAIN\\username
+In some cases Windows will incorrectly prepend the NT domain to the username with two backslashes. Example:  
+    `MYDOMAIN\\username`  
 The workaround for this is making the user go through all the login prompts 
 (removing the NT domain), it will succeed after a while. It would also be possible 
 to automatically detect and strip out these usernames but that could be problematic 
