@@ -97,15 +97,15 @@ actual size of the requires bodies quite well.
 
 ### Protocol Details
 Seen User-agents:  
-  * WebDAVFS/1.5 (01508000) Darwin/9.2.2 (i386)
-  * WebDAVFS/1.7 (01708000) Darwin/9.4.0 (i386)
-  * WebDAVFS/1.7 (01708000) Darwin/9.6.0 (i386)
+  * WebDAVFS/1.5 (01508000) Darwin/9.2.2 (i386)  
+  * WebDAVFS/1.7 (01708000) Darwin/9.4.0 (i386)  
+  * WebDAVFS/1.7 (01708000) Darwin/9.6.0 (i386)  
 Finder requires all files to have the Content-Length header, without it, you'll get really strange results
 
 ### Properties
-For files and directories, Finder will request the following properties:
-  * getlastmodified
-  * getcontentlength
+For files and directories, Finder will request the following properties:  
+  * getlastmodified  
+  * getcontentlength  
   * resourceType
 
 Rarely it will also ask for appledoubleheader, defined in the 
@@ -114,10 +114,10 @@ way to request the resource forks, but Finder doesn't follow its own standard an
 still requests for ._filename-type requests. You can freely ignore this.
 
 Initially, Finder will make a seperate request to retrieve the quota information, 
-using the following properties:
-  * quota-available-bytes
-  * quota-used-bytes
-  * quota
+using the following properties:  
+  * quota-available-bytes  
+  * quota-used-bytes  
+  * quota  
   * quotaused
 
 So far I haven't been able to figure out where 'quota' and 'quotaused' are defined, 
