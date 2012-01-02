@@ -59,7 +59,7 @@ CyberDuck
 NetDrive  
 [OpenOffice](openoffice)  
 [MicrosoftOfficeClient](microsoft_office_client)  
-[Transmit](transmit)  
+[Transmit](transmit)
 
 ### Troubleshooting
 WebDAV servers can be hard to debug, because the error messages reported by clients 
@@ -69,8 +69,8 @@ the debugging proxy is the tool to reveal it.
 
 Some tools:
 
-[charles](http://www.charlesproxy.com/) (free trail available)  
-[wireshark](http://www.wireshark.org/)  
+[charles](http://www.charlesproxy.com/) (free trial available)  
+[wireshark](http://www.wireshark.org/)
 
 ### Thats it
 Well, almost.. This WebDAV folder is wide open, everybody can read and write. 
@@ -80,4 +80,4 @@ Implement HTTP authentication to lock it down.
 The VirtualFilesystems manual describes how to create your own dav shares.  
 The TemporaryFileFilter manual describes how to deal with the various temporary files editors and clients tend to create.  
 Add Authentication  
-Generate HTML indexes for browser access  
+Generate HTML indexes for browser access
