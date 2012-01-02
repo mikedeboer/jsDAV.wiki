@@ -35,3 +35,6 @@ If you want to use jsDAV, just run `node test/test_server.js` and you're off.
 
 ### Next steps
 For more information on how to use jsDAV, head over to the [Getting Started](getting_started) page.
+
+
+*Based on the original document at http://code.google.com/p/sabredav/wiki/Installation*

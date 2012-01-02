@@ -138,3 +138,5 @@ A more common encoding is %C3%BC (U+00FC), which is a single codepoint for the
 u-umlaut, instead of the combination.
 
 Currently jsDAV does not normalize, but it might in the future if there's sufficient interest.
+
+*Based on the original document at http://code.google.com/p/sabredav/wiki/Finder*

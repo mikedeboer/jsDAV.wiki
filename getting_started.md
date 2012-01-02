@@ -81,3 +81,5 @@ The VirtualFilesystems manual describes how to create your own dav shares.
 The TemporaryFileFilter manual describes how to deal with the various temporary files editors and clients tend to create.  
 Add Authentication  
 Generate HTML indexes for browser access
+
+*Based on the original document at http://code.google.com/p/sabredav/wiki/GettingStarted*
