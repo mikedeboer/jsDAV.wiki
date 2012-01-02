@@ -50,15 +50,25 @@ If you see anything else, something went wrong during setup. Now you can connect
 to the WebDAV server using your client. For more details, check the Client-specific pages:
 
 [OS/X Finder](finder)
+
 [Microsoft Windows Web Folders](windows)
+
 [DavFS](davfs)
+
 CyberDuck
+
 [BitKinex](bitkinex)
+
 [Gnome](gnome)
+
 [KDE](kde)
+
 NetDrive
+
 [OpenOffice](openoffice)
+
 [MicrosoftOfficeClient](microsoft_office_client)
+
 [Transmit](transmit)
 
 ##Troubleshooting
@@ -70,6 +80,7 @@ the debugging proxy is the tool to reveal it.
 Some tools:
 
 [charles](http://www.charlesproxy.com/) (free trail available)
+
 [wireshark](http://www.wireshark.org/)
 
 ##Thats it
