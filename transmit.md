@@ -3,7 +3,7 @@ Transmit is a commercial WebDAV (as well as sftp and ftp) client for OSX. It can
 either browse WebDAV sites in a simple browser, but it's also capable of mounting 
 WebDAV drives using MacFuse.
 
-## Implementor notes
+### Implementor notes
 Transmit 4 had issues with multiple namespace declarations (DAV: appeared twice). 
 This bug was promised to be fixed in a next version of Transmit, but it's also 
 fixed in jsDAV.
@@ -20,9 +20,8 @@ such as lighttpd and nginx, as well as using apache + fastcgi.
 If you plan to support Transmit you are strongly adviced to just use NodeJS standalone.
 
 ### Protocol details
-Transmit uses the following user agent:
-
-    WebDAVFS/1.2.7 (01278000) Transmit/4.0 neon/0.29.3
+Transmit uses the following user agent:  
+    `WebDAVFS/1.2.7 (01278000) Transmit/4.0 neon/0.29.3`
 
 Transmit first does an OPTIONS request on the url, and then a propfind only requesting 
 the `{DAV:}resourcetype` property.
