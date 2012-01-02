@@ -34,4 +34,4 @@ directory you really need is the lib/ directory, which is where all the Javascri
 If you want to use jsDAV, just run `node test/test_server.js` and you're off.
 
 ### Next steps
-For more information on how to use jsDAV, head over to the [Getting Started](wiki/getting_started) page.
+For more information on how to use jsDAV, head over to the [Getting Started](getting_started) page.
