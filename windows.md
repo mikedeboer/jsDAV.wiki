@@ -50,7 +50,7 @@ You absolutely need to connect to a directory on your webdav service. Connecting
 directly to the root of a domain will not work. (this might no longer be true for Windows 7).
 Basic Auth will not work by default, using either no authentication at all or using 
 Digest authentication will work. See [Authentication](authentication)
-You can then map a network drive by using the 'Map network drive' menu in Explorer, or type:
+You can then map a network drive by using the 'Map network drive' menu in Explorer, or type:  
     net use * http://example.org/dav/
 
 ### Protocol details
