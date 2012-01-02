@@ -1,7 +1,7 @@
-#Getting Started
+# Getting Started
 Before starting this tutorial, make sure you have completed the [Installation](installation) steps.
 
-##Setup Tutorial
+### Setup Tutorial
 Create an empty project directory. You should make sure this is accessable by your browser.
 
 You can test if installation was succesful by creating a small test.js file containing the following:
@@ -33,7 +33,7 @@ Next, we're going to create the server.js file. This is an example of such a fil
         locksBackend: new jsDAV_Locks_Backend_FS(__dirname + "/data")
     }, 8000);
 
-##Client Setup
+### Client Setup
 Now you have your jsDAV installation running. You can open it up in the browser 
 to see if everything went as expected. The following error should be displayed:
 
@@ -61,7 +61,7 @@ NetDrive
 [MicrosoftOfficeClient](microsoft_office_client)  
 [Transmit](transmit)  
 
-##Troubleshooting
+### Troubleshooting
 WebDAV servers can be hard to debug, because the error messages reported by clients 
 are often generic and cryptic. It is highly recommended to use a debugging proxy 
 to find out whats going on over the wire. If your application returns an error, 
@@ -72,11 +72,11 @@ Some tools:
 [charles](http://www.charlesproxy.com/) (free trail available)  
 [wireshark](http://www.wireshark.org/)  
 
-##Thats it
+### Thats it
 Well, almost.. This WebDAV folder is wide open, everybody can read and write. 
 Implement HTTP authentication to lock it down.
 
-##Next steps
+### Next steps
 The VirtualFilesystems manual describes how to create your own dav shares.  
 The TemporaryFileFilter manual describes how to deal with the various temporary files editors and clients tend to create.  
 Add Authentication  
