@@ -13,7 +13,7 @@ If you don't have a working NPM installation yet, head over the the NPM installa
 
 If you have NPM up and running, install with the following command:
 
-`npm install jsdav`
+`npm install jsDAV`
 
 ### Manual installation
 You can also git clone the latest and greatest manually. If you don't have a working Git 
@@ -21,7 +21,7 @@ installation yet, head over the the Git installation instructions.
 
 If you have Git up and running, clone the jsDAV repository with the following commands:
 
-`git clone http://github.com/mikedeboer/jsdav.git`
+`git clone http://github.com/mikedeboer/jsDAV.git`
 
 `cd jsdav && git submodule update --init --recursive`
 
