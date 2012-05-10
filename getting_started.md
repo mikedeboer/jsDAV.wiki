@@ -23,7 +23,7 @@ Next, we're going to create the server.js file. This is an example of such a fil
     "use strict";
 
     var jsDAV = require("jsdav/lib/jsdav"),
-    var jsDAV_Locks_Backend_FS = require("jsdav/lib/DAV/plugins/locks/fs");
+        jsDAV_Locks_Backend_FS = require("jsdav/lib/DAV/plugins/locks/fs");
     
     // setting debugMode to TRUE outputs a LOT of information to console
     //jsDAV.debugMode = true;
