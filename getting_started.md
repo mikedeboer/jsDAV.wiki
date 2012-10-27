@@ -6,7 +6,7 @@ Create an empty project directory. You should make sure this is accessable by yo
 
 You can test if installation was succesful by creating a small test.js file containing the following:
 
-    var jsDAV_Server = require("jsdav/lib/DAV/server");
+    var jsDAV_Server = require("jsDAV/lib/DAV/server");
     console.log("jsDAV " + jsDAV_Server.VERSION + " is installed.");
 
 Next, create two directories called 'data' and 'public'. We're going to use the 
@@ -22,8 +22,8 @@ Next, we're going to create the server.js file. This is an example of such a fil
 
     "use strict";
 
-    var jsDAV = require("jsdav/lib/jsdav"),
-        jsDAV_Locks_Backend_FS = require("jsdav/lib/DAV/plugins/locks/fs");
+    var jsDAV = require("jsDAV/lib/jsdav"),
+        jsDAV_Locks_Backend_FS = require("jsDAV/lib/DAV/plugins/locks/fs");
     
     // setting debugMode to TRUE outputs a LOT of information to console
     //jsDAV.debugMode = true;
