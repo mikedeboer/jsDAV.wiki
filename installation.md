@@ -21,7 +21,7 @@ installation yet, head over the the Git installation instructions.
 
 If you have Git up and running, clone the jsDAV repository with the following commands:
 ```bash
-git clone http://github.com/mikedeboer/jsDAV.git`
+git clone http://github.com/mikedeboer/jsDAV.git
 
 npm install
 ```

@@ -5,10 +5,10 @@ Before starting this tutorial, make sure you have completed the [Installation](i
 Create an empty project directory. You should make sure this is accessable by your browser.
 
 You can test if installation was succesful by creating a small test.js file containing the following:
-
+```javascript
     var jsDAV_Server = require("jsDAV/lib/DAV/server");
     console.log("jsDAV " + jsDAV_Server.VERSION + " is installed.");
-
+```
 Next, create two directories called 'data' and 'public'. We're going to use the 
 'public' directory to share files through WebDAV, 'data' is for other information. 
 Make sure both folders are writable by the server. 
