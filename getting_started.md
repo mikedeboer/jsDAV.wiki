@@ -19,20 +19,17 @@ take your pick!
 If you're not sure how to do this, please consult your system administrator.
 
 Next, we're going to create the server.js file. This is an example of such a file:
+```javascript
+var jsDAV = require("jsDAV/lib/jsdav");
+// setting debugMode to TRUE outputs a LOT of information to console
+//jsDAV.debugMode = true;
+var jsDAV_Locks_Backend_FS = require("jsDAV/lib/DAV/plugins/locks/fs");
 
-    "use strict";
-
-    var jsDAV = require("jsDAV/lib/jsdav"),
-        jsDAV_Locks_Backend_FS = require("jsDAV/lib/DAV/plugins/locks/fs");
-    
-    // setting debugMode to TRUE outputs a LOT of information to console
-    //jsDAV.debugMode = true;
-    
-    jsDAV.createServer({
-        node: __dirname + "/public",
-        locksBackend: new jsDAV_Locks_Backend_FS(__dirname + "/data")
-    }, 8000);
-
+jsDAV.createServer({
+    node: __dirname + "/../test/assets",
+    locksBackend: jsDAV_Locks_Backend_FS.new(__dirname + "/data")
+}, 8000);
+```
 ### Client Setup
 Now you have your jsDAV installation running. You can open it up in the browser 
 to see if everything went as expected. The following error should be displayed:
