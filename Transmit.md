@@ -1,7 +1,7 @@
 # Transmit
-Transmit is a commercial WebDAV (as well as sftp and ftp) client for OSX. It can 
-either browse WebDAV sites in a simple browser, but it's also capable of mounting 
-WebDAV drives using MacFuse.
+[Transmit](http://www.panic.com/transmit/) is a commercial WebDAV (as well as sftp 
+and ftp) client for OSX. It can either browse WebDAV sites in a simple browser, 
+but it's also capable of mounting WebDAV drives using [MacFuse](http://code.google.com/p/macfuse/).
 
 ### Implementor notes
 Transmit 4 had issues with multiple namespace declarations (DAV: appeared twice). 
@@ -32,7 +32,7 @@ Once it's sure it's dealing with a collection, it requests the following propert
   * getlastmodified  
   * resourcetype
 
-When transmit is used to mount the webdav share, the following ueragent is used:  
+When transmit is used to mount the webdav share, the following useragent is used:  
     `WebDAVFS/1.2.7 (01278000) TransmitFSHelper/1.0 neon/0.29.3`
 
 It requests for the same properties as before, as well as the following:  

@@ -1,6 +1,6 @@
 # Gnome GVFS client
 
-The Gnome client is a pretty good client, and will do only a conservativ amount of 
+The Gnome client is a pretty good client, and will do only a conservative amount of 
 requests.
 
 ### Implementer info
