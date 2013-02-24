@@ -40,7 +40,7 @@ can be a bit more error-prone.
 OS X was one of the first clients to support it (in 10.6). Although the client 
 has gotten a LOT better, especially the client shipped in 10.6 has a ton of problems.
 
-Read [OSXAddressbook](wiki/OSXAddressbook) for more information.
+Read [OSXAddressbook](OSXAddressbook) for more information.
 
 ### Adding users
 jsDAV does not provide an administrative interface. While this may happen in the 
@@ -51,8 +51,8 @@ In order to allow a user to log in, add them to the users table. You must also
 add them to the principals table to enable addressbook access.
 
 ### See also
-  * [CardDAV directory](wiki/carddav_directory)
-  * [Integration guide](wiki/carddav_integration)
-  * [vCard export plugin](wiki/carddav_vcard_export)
+  * [CardDAV directory](carddav_directory)
+  * [Integration guide](carddav_integration)
+  * [vCard export plugin](carddav_vcard_export)
 
 *Based on the original document at http://code.google.com/p/sabredav/wiki/*
