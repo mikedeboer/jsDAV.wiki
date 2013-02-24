@@ -10,15 +10,15 @@ Usually there will be someone to quickly answer your questions.
 ### Pages
   * [Getting Started]
   * [Installation]
-  * [FAQ](wiki/faq)
-  * [Integration Guide](wiki/integration_guide)
-  * [Plugins](wiki/plugins)
-  * [Authentication](wiki/authentication)
-  * [CalDAV](wiki/caldav)
-  * [CardDAV](wiki/carddav)
-  * [Scalability](wiki/scalability)
+  * [FAQ](wiki/FAQ)
+  * [Integration Guide](wiki/Integration-Guide)
+  * [Plugins](wiki/Plugins)
+  * [Authentication](wiki/Authentication)
+  * [CalDAV](wiki/CalDAV)
+  * [CardDAV](wiki/CardDAV)
+  * [Scalability](wiki/Scalability)
 
-[Getting Started]: wiki/getting_started
-[Installation]: wiki/installation
+[Getting Started]: wiki/Getting-Started
+[Installation]: wiki/Installation
 
 *Based on the original document at http://code.google.com/p/sabredav/wiki/*
