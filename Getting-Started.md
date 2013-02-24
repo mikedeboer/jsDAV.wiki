@@ -46,17 +46,17 @@ to see if everything went as expected. The following error should be displayed:
 If you see anything else, something went wrong during setup. Now you can connect 
 to the WebDAV server using your client. For more details, check the Client-specific pages:
 
-[OS/X Finder](finder)  
-[Microsoft Windows Web Folders](windows)  
-[DavFS](davfs)  
+[OS/X Finder](Finder)  
+[Microsoft Windows Web Folders](Windows)  
+[DavFS](DavFS)  
 CyberDuck  
-[BitKinex](bitkinex)  
-[Gnome](gnome)  
-[KDE](kde)  
+[BitKinex](BitKinex)  
+[Gnome](Gnome)  
+[KDE](KDE)  
 NetDrive  
-[OpenOffice](openoffice)  
-[MicrosoftOfficeClient](microsoft_office_client)  
-[Transmit](transmit)
+[OpenOffice/ LibreOffice](OpenOffice)  
+[Microsoft Office Client](Microsoft-Office-Client)  
+[Transmit](Transmit)
 
 ### Troubleshooting
 WebDAV servers can be hard to debug, because the error messages reported by clients 
@@ -66,8 +66,9 @@ the debugging proxy is the tool to reveal it.
 
 Some tools:
 
-[charles](http://www.charlesproxy.com/) (free trial available)  
-[wireshark](http://www.wireshark.org/)
+[Charles](http://www.charlesproxy.com/) (free trial available)  
+[HTTPScoop](http://www.tuffcode.com/) (Recommended for OSX users!)
+[Wireshark](http://www.wireshark.org/)
 
 ### Thats it
 Well, almost.. This WebDAV folder is wide open, everybody can read and write. 
@@ -75,8 +76,9 @@ Implement HTTP authentication to lock it down.
 
 ### Next steps
 The VirtualFilesystems manual describes how to create your own dav shares.  
-The TemporaryFileFilter manual describes how to deal with the various temporary files editors and clients tend to create.  
-Add Authentication  
-Generate HTML indexes for browser access
+The TemporaryFileFilter manual describes how to deal with the various temporary 
+files editors and clients tend to create.  
+
+  * [Add Authentication](Authentication)
 
 *Based on the original document at http://code.google.com/p/sabredav/wiki/GettingStarted*
