@@ -42,18 +42,18 @@ Hiding it hasn't caused any issues for other clients, so it should be safe to ca
 
 ### Properties
 Microsoft office may perform the following request to update a file's properties:
-
+```xml
     <D:propertyupdate xmlns:D="DAV:" xmlns:Z="urn:schemas-microsoft-com:">
-            <D:set>
-                    <D:prop>
-                            <Z:Win32CreationTime>Mon, 12 Dec 2011 17:37:08 GMT</Z:Win32CreationTime>
-                            <Z:Win32LastAccessTime>Mon, 12 Dec 2011 17:37:08 GMT</Z:Win32LastAccessTime>
-                            <Z:Win32LastModifiedTime>Mon, 12 Dec 2011 17:37:08 GMT</Z:Win32LastModifiedTime>
-                            <Z:Win32FileAttributes>00002002</Z:Win32FileAttributes>
-                    </D:prop>
-            </D:set>
+        <D:set>
+            <D:prop>
+                <Z:Win32CreationTime>Mon, 12 Dec 2011 17:37:08 GMT</Z:Win32CreationTime>
+                <Z:Win32LastAccessTime>Mon, 12 Dec 2011 17:37:08 GMT</Z:Win32LastAccessTime>
+                <Z:Win32LastModifiedTime>Mon, 12 Dec 2011 17:37:08 GMT</Z:Win32LastModifiedTime>
+                <Z:Win32FileAttributes>00002002</Z:Win32FileAttributes>
+            </D:prop>
+        </D:set>
     </D:propertyupdate>
-
+```
 However, it appears to disregard any existing locks on the resource, and attempt 
 to perform this request without any supplied lock tokens.
 
