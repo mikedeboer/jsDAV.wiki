@@ -66,9 +66,9 @@ the debugging proxy is the tool to reveal it.
 
 Some tools:
 
-[Charles](http://www.charlesproxy.com/) (free trial available)  
-[HTTPScoop](http://www.tuffcode.com/) (Recommended for OSX users!)
-[Wireshark](http://www.wireshark.org/)
+  * [Charles](http://www.charlesproxy.com/) (free trial available)  
+  * [HTTPScoop](http://www.tuffcode.com/) (Recommended for OSX users!)
+  * [Wireshark](http://www.wireshark.org/)
 
 ### Thats it
 Well, almost.. This WebDAV folder is wide open, everybody can read and write. 
