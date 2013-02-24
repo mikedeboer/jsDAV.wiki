@@ -40,6 +40,7 @@ It requests for the same properties as before, as well as the following:
   * quota-used-bytes  
   * quota  
   * quota-used  
+
 The last 2 are non-standard.
 
 Transmit (or OSX) also seems to create a .Trashes folder as soon as the connection 
