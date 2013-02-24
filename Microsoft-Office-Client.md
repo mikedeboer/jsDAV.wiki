@@ -57,4 +57,23 @@ Microsoft office may perform the following request to update a file's properties
 However, it appears to disregard any existing locks on the resource, and attempt 
 to perform this request without any supplied lock tokens.
 
+### Office 2011 for Mac notes
+When using the "Open URL" feature from Office 2011, it makes the following PROPFIND request:
+```
+PROPFIND /filename.docx HTTP/1.1
+From: 127.0.0.1
+User-Agent: Microsoft Office
+Accept: */*
+Accept-Language: en
+Translate: f
+Brief: t
+Depth: 0
+Content-Type: text/xml; charset=utf-8
+Content-Length: 236
+Connection: Keep-Alive
+Host: localhost:80
+
+<?xml version="1.0" encoding="utf-8"?><D:propfind xmlns:D="DAV:"><D:prop><D:resourcetype/><D:getetag/><D:getcontentlength/><D:getmodifiedby/><D:creationdate/><D:getlastmodified/><D:lockdiscovery/><D:supportedlock/></D:prop></D:propfind>
+```
+
 *Based on the original document at http://code.google.com/p/sabredav/wiki/MicrosoftOfficeClient*
