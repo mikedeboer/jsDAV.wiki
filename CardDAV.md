@@ -53,6 +53,6 @@ add them to the principals table to enable addressbook access.
 ### See also
   * [CardDAV directory](CardDAV-Directory)
   * [Integration guide](CardDAV-Integration)
-  * [vCard export plugin](CardDAV-vCard-Export)
+  * [vCard export plugin](CardDAV-vCard-Export-Plugin)
 
 *Based on the original document at http://code.google.com/p/sabredav/wiki/*
