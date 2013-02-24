@@ -138,7 +138,7 @@ most clients use the uuid.ics format, you can't rely on the url to e an uuid. An
 string could be sent, and upper/lowercase can vary. Therefore it's not a true uuid 
 field.
 
-The `jsCalDAV_Backend_AbstractBackend class also uses a generic 'id' field. This 
+The `jsCalDAV_Backend_AbstractBackend` class also uses a generic 'id' field. This 
 id is never sent to the client. It can hold any content, but it's specifically 
 added to allow you to store for example a database id.
 
