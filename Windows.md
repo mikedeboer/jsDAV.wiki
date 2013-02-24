@@ -4,8 +4,9 @@
   1. Open 'Computer' from your start menu or desktop  
   2. Open the 'Map network drive' wizard  
   3. Enter the full http:// address to your webdav installation  
-Note: You may need to install Software Update for Web Folders (KB907306) to avoid 
-the following error: "The folder you entered does not appear to be valid".
+
+Note: You may need to install [Software Update for Web Folders (KB907306)](http://www.microsoft.com/downloads/details.aspx?FamilyId=17C36612-632E-4C04-9382-987622ED1D64&displaylang=en)
+to avoid the following error: "The folder you entered does not appear to be valid".
 
 ### Connecting for Windows XP / IE 6
   1. Open up Internet Explorer  
@@ -43,10 +44,11 @@ from and into a webdav folder.
 
 There are some restrictions to this however:
 
-You absolutely need to connect to a directory on your webdav service. Connecting 
+  * You absolutely need to connect to a directory on your webdav service. Connecting 
 directly to the root of a domain will not work. (this might no longer be true for Windows 7).
-Basic Auth will not work by default, using either no authentication at all or using 
-Digest authentication will work. See [Authentication](authentication)
+  * Basic Auth will not work by default, using either no authentication at all or using 
+Digest authentication will work. See [Authentication](Authentication)
+
 You can then map a network drive by using the 'Map network drive' menu in Explorer, or type:  
     `net use * http://example.org/dav/`
 
@@ -70,10 +72,10 @@ either, and i'd recommend against doing anything with it.
 
 ### Creating new files
 Windows seems to perform the following actions when doing a PUT request:  
-  * Create an empty file using PUT  
-  * Lock the newly created file  
-  * PUT on the same file again with the actual file body  
-  * A PROPPATCH request  
+  1. Create an empty file using PUT  
+  2. Lock the newly created file  
+  3. PUT on the same file again with the actual file body  
+  4. A PROPPATCH request  
 
 ### Microsoft Office
 Microsoft Office (at least Office 2k) uses the user agent `Microsoft Data Access Internet Publishing Provider DAV`.
@@ -90,8 +92,10 @@ but in the meantime we'll return '200 Ok' for HEAD requests on collections.
 
 ### Properties
 Windows XP requires a special format for the getlastmodified dav property in the 
-propfind response. An example is :  
-    `<d:getlastmodified xmlns:b="urn:uuid:c2f41010-65b3-11d1-a29f-00aa00c14882/" b:dt="dateTime.rfc1123">Sat, 26 Apr 2008 18:00:18 -0400</d:getlastmodified>`
+propfind response. An example is:
+```xml
+<d:getlastmodified xmlns:b="urn:uuid:c2f41010-65b3-11d1-a29f-00aa00c14882/" b:dt="dateTime.rfc1123">Sat, 26 Apr 2008 18:00:18 -0400</d:getlastmodified>
+```
 
 Windows XP requests the following webdav properties when making requests:  
   * name  
@@ -129,15 +133,19 @@ Create a new registry key called `HKLM\SYSTEM\CurrentControlSet\Services\WebClie
 Set the value to `1` (without quotes).
 It was also reported that in certain cases `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\WebClient\Parameters\BasicAuthLevel` 
 needs to be set to `2`  
-  * KB928692  
-  * KB841215  
-Save the following to a .reg file and open it to simplify patching the registry:
+  * [KB928692](http://support.microsoft.com/?scid=kb%3Ben-us%3B928692&x=21&y=17)
+  * [KB841215](http://support.microsoft.com/kb/841215)
 
+Save the following to a .reg file and open it to simplify patching the registry:
+```
     [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\WebClient\Parameters]
     "UseBasicAuth"=dword:00000001
     "BasicAuthLevel"=dword:00000002
+```
 In some cases Windows will incorrectly prepend the NT domain to the username with two backslashes. Example:  
-    `MYDOMAIN\\username`  
+```
+MYDOMAIN\\username
+```
 The workaround for this is making the user go through all the login prompts 
 (removing the NT domain), it will succeed after a while. It would also be possible 
 to automatically detect and strip out these usernames but that could be problematic 
@@ -161,6 +169,7 @@ You may receive one of the following error messages while downloading a file
 from a WebDAV volume:  
   * "Cannot Copy FileName: Cannot read from the source file or disk" (Windows Vista or XP SP1 with security update 896426 installed)  
   * "Error 0x800700DF: The file size exceeds the limit allowed and cannot be saved." (Windows 7)  
+
 The limitation can only be disabled on client side, by changing registry keys. See this article for detailed instructions.
 
 ### Windows 7 performance issues
@@ -170,19 +179,19 @@ WebDAV volumes on Windows 7 is very slow.
 The issue can be solved by unchecking "Automatic Detect Settings" in IE8 / Tools / 
 Internet Options / Connections / LAN Settings.
 
-See this article with further information.
+See [this article with further information](http://oddballupdate.com/2009/12/18/fix-slow-webdav-performance-in-windows-7/).
 
 ### {DAV:}displayname support
 It was reported in earlier clients (XP at least, and perhaps Vista too) that sending 
 back a displayname can cause the client to use the displayname instead of a url 
 to access resources.
 
-This will cause all kinds of bugs, so it's best to avoid {DAV:}displayname entirely. 
+This will cause all kinds of bugs, so it's best to avoid `{DAV:}displayname` entirely. 
 It was was reported that this bug was 'fixed' in Windows 7 by taking out support 
-for {DAV:}displayname entirely.
+for `{DAV:}displayname` entirely.
 
 ### More information
-greenbytes.de has a good list of information with detailed information about some 
-of these bugs.
+greenbytes.de has a [good list](http://greenbytes.de/tech/webdav/webdav-redirector-list.html)
+of information with detailed information about some of these bugs.
 
 *Based on the original document at http://code.google.com/p/sabredav/wiki/Windows*

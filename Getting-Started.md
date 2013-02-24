@@ -1,5 +1,5 @@
 # Getting Started
-Before starting this tutorial, make sure you have completed the [Installation](installation) steps.
+Before starting this tutorial, make sure you have completed the [Installation](Installation) steps.
 
 ### Setup Tutorial
 Create an empty project directory. You should make sure this is accessable by your browser.
