@@ -57,7 +57,7 @@ NetDrive
 [OpenOffice/ LibreOffice](OpenOffice)  
 [Microsoft Office Client](Microsoft-Office-Client)  
 [Transmit](Transmit)
-[curl](commandline)
+[Commandline](curl)
 
 ### Troubleshooting
 WebDAV servers can be hard to debug, because the error messages reported by clients 
