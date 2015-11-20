@@ -17,7 +17,7 @@ jsDAV.createServer({
 
 To generate myhtdigest file:
 ```bash
-htdigest -c ./htdigest jsdavtest mylogin
+htdigest -c ./myhtdigest jsdavtest mylogin
 
 # remove empty line or it will crash into jsDAV
 perl -i -pe "chomp if eof" ./myhtdigest
